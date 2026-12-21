@@ -1,6 +1,6 @@
-<h1 align="center">Olá, eu sou o ghosthash9 👋</h1>
+<h1 align="center"> ghosthash9 </h1>
 
-<p align="center">[Uma frase sobre você, ex.: Desenvolvedor C++ e Go]</p>
+<p align="center">["6568e1158933296b86cdc3472474c883d9bac7b5b14092313cdc2aabdd8d4e79"]</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
@@ -13,6 +13,8 @@
 
 | Projeto | Linguagem | Descrição |
 |---|---|---|
-| [BTC-Price-Monitor](https://github.com/ghosthash9/BTC-Price-Monitor) | C++ | [descrição] |
-| [crypto_hash](https://github.com/ghosthash9/crypto_hash) | C++ | [descrição] |
-| [Wif_Hex_RMD160](https://github.com/ghosthash9/Wif_Hex_RMD160) | Go | [descrição] |
+| [BTC-Price-Monitor](https://github.com/ghosthash9/BTC-Price-Monitor) | C++ | [wallet btc,ESP32] |
+| [crypto_hash](https://github.com/ghosthash9/crypto_hash) | C++ | [brute-force BTC wallet] |
+| [Wif_Hex_RMD160](https://github.com/ghosthash9/Wif_Hex_RMD160) | Go | [key converter] |
+| [Exploit + Pro 14.04](https://github.com/ghosthash9/47) | JavaScript | [Exploit PS4] |
+| [Exploit + 14.00 + 14.02 ](https://github.com/ghosthash9/Freedom-web) | JavaScript | [Exploit PS4] |
