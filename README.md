@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./GHOSTHASH9.png" width="100%">
+  <img src="./banner.png" width="100%">
 </p>
 
 <p align="center">[6568e1158933296b86cdc3472474c883d9bac7b5b14092313cdc2aabdd8d4e79]</p>
