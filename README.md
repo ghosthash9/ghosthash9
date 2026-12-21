@@ -1,6 +1,6 @@
 <h1 align="center"> ghosthash9 </h1>
 
-<p align="center">[6568e1158933296b86cdc3472474c883d9bac7b5b14092313cdc2aabdd8d4e79: Desenvolvedor C++,Go,Rust,Python]</p>
+<p align="center">[6568e1158933296b86cdc3472474c883d9bac7b5b14092313cdc2aabdd8d4e79]</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
