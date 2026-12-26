@@ -20,3 +20,4 @@
 | [Wif_Hex_RMD160](https://github.com/ghosthash9/Wif_Hex_RMD160) | Go | [key converter] |
 | [Exploit + Pro 14.04](https://github.com/ghosthash9/47) | JavaScript | [Exploit PS4] |
 | [Exploit + 14.00 + 14.02 ](https://github.com/ghosthash9/Freedom-web) | JavaScript | [Exploit PS4] |
+| [Exploit + 14.05 ](https://github.com/ghosthash9/09) | JavaScript | [Exploit PS4 new corrected version] |
